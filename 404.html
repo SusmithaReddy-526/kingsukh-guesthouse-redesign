@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Page Not Found | King Sukh Guest House</title>
+  <meta name="description" content="The page you are looking for does not exist. Return to King Sukh Guest House homepage to book your luxury rooms.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              light: '#e2d5c3',
+              DEFAULT: '#c5a880',
+              dark: '#a3845b',
+              accent: '#d4af37',
+            },
+            luxury: {
+              black: '#0a0a0a',
+              dark: '#121212',
+              card: '#1a1a1a',
+              border: '#2a2a2a',
+              cream: '#faf8f5',
+              textlight: '#f3f4f6',
+            }
+          },
+          fontFamily: {
+            playfair: ['"Playfair Display"', 'serif'],
+            outfit: ['"Outfit"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body class="bg-luxury-black text-luxury-textlight h-full flex flex-col justify-between overflow-hidden relative">
+
+  <!-- Background decorative rings -->
+  <div class="absolute -left-32 -top-32 w-80 h-80 rounded-full border border-gold/15 animate-pulse pointer-events-none"></div>
+  <div class="absolute -right-32 -bottom-32 w-96 h-96 rounded-full border border-gold/15 animate-pulse pointer-events-none"></div>
+
+  <!-- Header -->
+  <header class="py-6 border-b border-luxury-border/40 relative z-10">
+    <div class="container mx-auto px-6 flex justify-center">
+      <a href="index.html" class="flex items-center gap-2" aria-label="Go to homepage">
+        <div class="flex items-center justify-center w-9 h-9 rounded-lg border border-gold-dark">
+          <span class="font-playfair text-base font-bold text-gold">KS</span>
+        </div>
+        <div>
+          <span class="block font-playfair text-sm font-semibold leading-none tracking-wide text-gold">KING SUKH</span>
+          <span class="text-[8px] font-medium tracking-[0.2em] text-neutral-500 uppercase">Guest House</span>
+        </div>
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="flex-grow flex items-center justify-center relative z-10 px-4">
+    <div class="glass-card rounded-2xl max-w-md w-full p-8 md:p-12 text-center border border-gold/25 shadow-2xl animate-fade-in-up">
+      <!-- 404 Heading -->
+      <span class="font-playfair text-7xl md:text-8xl font-bold text-gold-gradient block tracking-wider mb-2">404</span>
+      <h1 class="font-playfair text-xl md:text-2xl font-bold tracking-wide text-white mb-4">Lost In The Wilderness?</h1>
+      
+      <div class="h-[1px] w-16 bg-gold-dark mx-auto my-6"></div>
+      
+      <p class="text-xs md:text-sm text-neutral-400 font-light leading-relaxed mb-8">
+        The page you are looking for has been moved, renamed, or is temporarily unavailable. Let us guide you back to our luxury guest rooms.
+      </p>
+
+      <!-- Back home CTA -->
+      <a href="index.html" class="btn-gold block w-full text-center flex items-center justify-center gap-2" role="button">
+        <i class="fas fa-arrow-left-long text-xs"></i>
+        Return to Home
+      </a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-6 border-t border-luxury-border/40 relative z-10 text-center">
+    <p class="text-[9px] text-neutral-600 font-light">&copy; 2026 King Sukh Guest House. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

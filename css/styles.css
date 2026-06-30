@@ -1,0 +1,368 @@
+/* Custom CSS for King Sukh Guest House Redesign */
+
+/* Core HTML & Scroll Behavior */
+html {
+  scroll-behavior: smooth;
+  font-family: 'Outfit', sans-serif;
+}
+
+body {
+  background-color: #faf8f5;
+  color: #1f1f1f;
+  transition: background-color 0.3s, color 0.3s;
+  overflow-x: hidden;
+}
+
+body.dark {
+  background-color: #0a0a0a;
+  color: #f3f4f6;
+}
+
+/* Custom Selection styling */
+::selection {
+  background-color: #c5a880;
+  color: #0a0a0a;
+}
+
+/* Custom gold scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #a3845b;
+  border-radius: 9999px;
+  transition: background-color 0.3s;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #d4af37;
+}
+
+/* Elegant glassmorphism styles */
+.glass-nav {
+  background-color: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid #e8e2d5;
+}
+
+body.dark .glass-nav {
+  background-color: rgba(10, 10, 10, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.glass-card {
+  background-color: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid #e8e2d5;
+  box-shadow: 0 4px 20px -2px rgba(163, 132, 91, 0.05);
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body.dark .glass-card {
+  background-color: rgba(26, 26, 26, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid #2a2a2a;
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.6);
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-modal {
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid #e8e2d5;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+body.dark .glass-modal {
+  background-color: rgba(10, 10, 10, 0.96);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid #2a2a2a;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.75);
+}
+
+/* Luxury Gold Buttons */
+.btn-gold {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #a3845b, #c5a880, #a3845b);
+  background-size: 200% auto;
+  color: #ffffff;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  border-radius: 0.5rem;
+  padding: 0.875rem 1.5rem;
+  box-shadow: 0 4px 15px rgba(163, 132, 91, 0.2);
+  transition: all 0.3s ease;
+}
+
+.btn-gold:hover {
+  background-position: right center;
+  box-shadow: 0 6px 20px rgba(197, 168, 128, 0.35);
+  transform: translateY(-2px);
+}
+
+.btn-gold:active {
+  transform: translateY(0);
+}
+
+.btn-outline-gold {
+  background: transparent;
+  border: 1px solid #a3845b;
+  color: #a3845b;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  border-radius: 0.5rem;
+  padding: 0.875rem 1.5rem;
+  transition: all 0.3s ease;
+}
+
+body.dark .btn-outline-gold {
+  color: #e2d5c3;
+  border-color: #a3845b;
+}
+
+.btn-outline-gold:hover {
+  background-color: #c5a880;
+  border-color: #c5a880;
+  color: #0a0a0a;
+  transform: translateY(-2px);
+}
+
+body.dark .btn-outline-gold:hover {
+  background-color: #c5a880;
+  border-color: #c5a880;
+  color: #0a0a0a;
+}
+
+.btn-outline-gold:active {
+  transform: translateY(0);
+}
+
+/* Elegant line animations for links */
+.nav-link-underline {
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.nav-link-underline::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #d4af37;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s ease-out;
+}
+
+.nav-link-underline:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Luxury Title Gradients */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #a3845b 0%, #c5a880 50%, #d4af37 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom Cursor Styles */
+.custom-cursor {
+  width: 24px;
+  height: 24px;
+  border: 1px solid #c5a880;
+  border-radius: 50%;
+  position: fixed;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 9999;
+  transition: width 0.2s, height 0.2s, background-color 0.2s, border-color 0.2s;
+  mix-blend-mode: difference;
+}
+
+.custom-cursor-dot {
+  width: 6px;
+  height: 6px;
+  background-color: #c5a880;
+  border-radius: 50%;
+  position: fixed;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: difference;
+}
+
+/* Hover effects for custom cursor */
+.custom-cursor-hover {
+  width: 48px;
+  height: 48px;
+  background-color: rgba(197, 168, 128, 0.25);
+  border-color: #d4af37;
+}
+
+/* Hide cursor on touchscreen devices */
+@media (hover: none) and (pointer: coarse) {
+  .custom-cursor, .custom-cursor-dot {
+    display: none;
+  }
+}
+
+/* Custom Ken Burns animation for hero image */
+.ken-burns {
+  animation: kenburns 25s infinite alternate ease-in-out;
+}
+
+@keyframes kenburns {
+  0% {
+    transform: scale(1.03) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.15) translate(-1%, -0.5%);
+  }
+}
+
+/* Preloader custom SVG rotation */
+@keyframes spin-slow {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+.preloader-circle {
+  animation: spin-slow 3s linear infinite;
+}
+
+/* Shimmer effect for luxury cards */
+.shimmer-effect {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer-effect::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    to bottom right,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0) 40%,
+    rgba(255, 255, 255, 0.15) 50%,
+    rgba(255, 255, 255, 0) 60%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: rotate(45deg);
+  transition: all 0.8s;
+}
+
+.shimmer-effect:hover::after {
+  left: 120%;
+  top: 120%;
+  transition: all 0.8s ease;
+}
+
+/* Morphing Border Radius for About Image */
+.luxury-mask {
+  border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  animation: morph 10s ease-in-out infinite alternate;
+}
+
+@keyframes morph {
+  0% {
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  }
+  50% {
+    border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%;
+  }
+  100% {
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  }
+}
+
+/* Custom shadow effects */
+.luxury-shadow-sm {
+  box-shadow: 0 4px 20px -2px rgba(163, 132, 91, 0.08);
+}
+.luxury-shadow-lg {
+  box-shadow: 0 20px 40px -15px rgba(10, 10, 10, 0.35);
+}
+body.dark .luxury-shadow-lg {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+}
+
+/* Animations that are triggered when viewport entered */
+.reveal-fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-fade-in.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-zoom-in {
+  opacity: 0;
+  transform: scale(0.95);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-zoom-in.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.reveal-slide-left {
+  opacity: 0;
+  transform: translateX(-40px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-slide-left.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.reveal-slide-right {
+  opacity: 0;
+  transform: translateX(40px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-slide-right.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Grid Filter animation transitions */
+.gallery-item {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.gallery-item.hidden-item {
+  transform: scale(0.8);
+  opacity: 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: -10;
+}

@@ -1,0 +1,25 @@
+{
+  "name": "kingsukh-guesthouse-redesign",
+  "version": "1.0.0",
+  "description": "Premium, production-ready, fully responsive redesign of the King Sukh Guest House website.",
+  "main": "index.html",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./css/tailwind.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./css/tailwind.css --watch"
+  },
+  "keywords": [
+    "hotel",
+    "guest-house",
+    "purulia",
+    "baranti",
+    "luxury",
+    "tailwind"
+  ],
+  "author": "Antigravity",
+  "license": "ISC",
+  "devDependencies": {
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.4"
+  }
+}
